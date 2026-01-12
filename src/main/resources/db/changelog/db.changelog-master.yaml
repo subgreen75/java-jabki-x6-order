@@ -6,3 +6,10 @@ databaseChangeLog:
         - sqlFile:
             path: 20260111_2110_init_scheme.sql
             relativeToChangelogFile: true
+  - changeSet:
+      id: init-table
+      author: prazumov
+      changes:
+        - sqlFile:
+            path: 20260111_2114_init_tables.sql
+            relativeToChangelogFile: true
